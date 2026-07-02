@@ -60,7 +60,7 @@ st.markdown("""
         color: #818cf8;
     }
     </style>
-""", unsafe_allowed_html=True)
+""", unsafe_allow_html=True)
 
 st.title("🎯 Redrob AI Candidate Ranker Sandbox")
 st.markdown("Developed by **Team Mathur Sahab**. An interactive tool to stream, filter, feature-engineer, score, and justify candidate fits.")
@@ -233,13 +233,13 @@ if candidates_data_path:
     st.markdown("### 📊 Pipeline Summary")
     m_col1, m_col2, m_col3, m_col4 = st.columns(4)
     with m_col1:
-        st.markdown(f"<div class='card'><div class='metric-value'>{len(df)}</div><div>Total Candidates Loaded</div></div>", unsafe_allowed_html=True)
+        st.markdown(f"<div class='card'><div class='metric-value'>{len(df)}</div><div>Total Candidates Loaded</div></div>", unsafe_allow_html=True)
     with m_col2:
-        st.markdown(f"<div class='card'><div class='metric-value'>{honeypots_found}</div><div>Honeypots Blocked</div></div>", unsafe_allowed_html=True)
+        st.markdown(f"<div class='card'><div class='metric-value'>{honeypots_found}</div><div>Honeypots Blocked</div></div>", unsafe_allow_html=True)
     with m_col3:
-        st.markdown(f"<div class='card'><div class='metric-value'>{len(top_ranked)}</div><div>Candidates Ranked</div></div>", unsafe_allowed_html=True)
+        st.markdown(f"<div class='card'><div class='metric-value'>{len(top_ranked)}</div><div>Candidates Ranked</div></div>", unsafe_allow_html=True)
     with m_col4:
-        st.markdown(f"<div class='card'><div class='metric-value'>{t_end - t_start:.2f}s</div><div>Pipeline Runtime</div></div>", unsafe_allowed_html=True)
+        st.markdown(f"<div class='card'><div class='metric-value'>{t_end - t_start:.2f}s</div><div>Pipeline Runtime</div></div>", unsafe_allow_html=True)
         
     # Display Results
     st.markdown("### 🏆 Top Ranked Candidates")
