@@ -1,0 +1,45 @@
+# Redrob Hackathon — Submission Metadata
+team_name: "Mathur Sahab"
+
+primary_contact:
+  name: "Yashash Mathur"
+  email: "yashashmathur2005@gmail.com"
+  phone: "+91 6366728955"
+
+team_members:
+  - name: "Yashash Mathur"
+    email: "yashashmathur2005@gmail.com"
+    role: "ML Architect"
+
+github_repo: "https://github.com/mathuryashash/India_Runs_submission"
+sandbox_link: "https://huggingface.co/spaces/mathuryashash/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Windows 11 CPU"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.13.3"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 22
+
+ai_tools_used:
+  - "Claude"
+  - "Cursor"
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Claude for design, feature engineering, and code implementation of the pipeline. No candidate data was sent to hosted LLM APIs.
+
+methodology_summary: |
+  Intelligent hybrid-lite candidate ranking system. Incorporates deterministic honeypot blacklisting (experience mismatch, skill zero duration, assessment mismatch) and career trajectory product vs service company classification. Features are normalized into 5 groups (Title relevance, Skills depth, Behavioral signals, Hub location, and Anti-keyword stuffer penalties) and scored via weighted sum. Semantic similarity is precomputed using all-MiniLM-L6-v2, loaded from file (defaults to 0.5 if unavailable), completing execution in under 30 seconds.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
